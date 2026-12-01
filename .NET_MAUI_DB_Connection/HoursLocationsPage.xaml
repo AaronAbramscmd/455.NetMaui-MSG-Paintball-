@@ -23,16 +23,16 @@
                    FontSize="24" 
                    FontAttributes="Bold"
                    Margin="0,20,0,0"/>
-            
+
             <Label Text="(This is NOT the Paintball Field)" 
                    TextColor="#cccccc" 
                    HorizontalOptions="Center"/>
-            
+
             <Label Text="Adress: 1934 Route 211 East Middletown, NY 10941" 
                    TextColor="#ff3333" 
                    FontAttributes="Bold"
                    HorizontalOptions="Center"/>
-            
+
             <Label Text="Phone number: 845-457-4678" 
                    TextColor="#cccccc" 
                    HorizontalOptions="Center"/>
@@ -43,7 +43,7 @@
                    FontAttributes="Bold"
                    HorizontalOptions="Center"
                    Margin="0,10,0,0"/>
-            
+
             <Label Text="Monday: 11:00am - 5:00pm" TextColor="White" HorizontalOptions="Center"/>
             <Label Text="Tuesday: 11:00am - 5:00pm" TextColor="White" HorizontalOptions="Center"/>
             <Label Text="Wednesday: 11:00am - 5:00pm" TextColor="White" HorizontalOptions="Center"/>
@@ -58,12 +58,12 @@
                    TextColor="White" 
                    FontSize="24" 
                    FontAttributes="Bold"/>
-            
+
             <Label Text="Adress: 162 O'Haire Road Middletown, NY 10941" 
                    TextColor="#ff3333" 
                    FontAttributes="Bold"
                    HorizontalOptions="Center"/>
-            
+
             <Label Text="Follow the long gravel road into our parking lot." 
                    TextColor="White" 
                    HorizontalOptions="Center"/>
@@ -74,7 +74,7 @@
                    FontAttributes="Bold"
                    HorizontalOptions="Center"
                    Margin="0,10,0,0"/>
-            
+
             <Label Text="Open every Saturday &amp; Sunday: 10:00am - 5:00pm" TextColor="White" HorizontalOptions="Center"/>
             <Label Text="Open during the week by reservation of 15 or more players." TextColor="White" HorizontalOptions="Center"/>
 
