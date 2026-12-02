@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="msg_MAUI2.GelPartyPage"
+             Title="Gel Ball Parties"
+             BackgroundColor="#0d0d0d">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,30,20,30" Spacing="15">
+
+            <Label Text="Gel Ball Parties" 
+                   TextColor="#d00000" 
+                   FontSize="32" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Ultra low impact | For ages 6-11 years old" 
+                   TextColor="White" 
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <Border Stroke="#333333" StrokeThickness="1" BackgroundColor="#292929" Padding="15" Margin="0,20,0,0">
+                <Label Text="1.5 Hour Party&#10;Reservation and $100 deposit required&#10;Available April 1st - October 31st" 
+                       TextColor="White" 
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       HorizontalTextAlignment="Center"/>
+            </Border>
+
+            <Border Stroke="#333333" StrokeThickness="1" BackgroundColor="#111111" Padding="15" Margin="0,10,0,0">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Package #1: Up to 8 players" 
+                           TextColor="#ff3333" 
+                           FontSize="18" 
+                           FontAttributes="Bold"/>
+                    <Label Text="$229 plus tax" 
+                           TextColor="#cccccc"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Stroke="#333333" StrokeThickness="1" BackgroundColor="#111111" Padding="15" Margin="0,10,0,0">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Package #2: Up to 9-12 players" 
+                           TextColor="#ff3333" 
+                           FontSize="18" 
+                           FontAttributes="Bold"/>
+                    <Label Text="$329 plus tax" 
+                           TextColor="#cccccc"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Stroke="#333333" StrokeThickness="1" BackgroundColor="#111111" Padding="15" Margin="0,10,0,0">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Package #3: Up to 13-15 players" 
+                           TextColor="#ff3333" 
+                           FontSize="18" 
+                           FontAttributes="Bold"/>
+                    <Label Text="$429 plus tax" 
+                           TextColor="#cccccc"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="(15 players is the maximum party size)" 
+                   TextColor="#888888" 
+                   HorizontalOptions="Center"
+                   Margin="0,5,0,0"/>
+
+            <Border Stroke="#555555" StrokeThickness="1" BackgroundColor="#1a1a1a" Padding="15" Margin="0,20,0,0">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Each gel ball package includes:" 
+                           TextColor="White" 
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Admissions, gel ball guns, masks, chest protectors, unlimited ammo, private games, and referee." 
+                           TextColor="#bbbbbb"
+                           HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Book a Gel Party" 
+                    Clicked="OnBookClicked" 
+                    BackgroundColor="#d00000" 
+                    TextColor="White" 
+                    FontAttributes="Bold"
+                    FontSize="20"
+                    CornerRadius="5"
+                    HeightRequest="60"
+                    Margin="0,30,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
