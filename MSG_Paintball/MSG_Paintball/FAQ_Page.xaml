@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MSG_Paintball.FAQ_Page"
+    Title="FAQ"
+    BackgroundColor="#0D0D0D"
+    NavigationPage.HasNavigationBar="False">
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+
+            <Style x:Key="NavStyle" TargetType="Label">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontSize" Value="18" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="VerticalOptions" Value="Center" />
+            </Style>
+
+            <Style x:Key="QuestionStyle" TargetType="Label">
+                <Setter Property="TextColor" Value="#222222" />
+                <Setter Property="FontSize" Value="18" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+
+            <Style x:Key="AnswerStyle" TargetType="Label">
+                <Setter Property="TextColor" Value="#222222" />
+                <Setter Property="FontSize" Value="15" />
+                <Setter Property="Margin" Value="0,5,0,0" />
+            </Style>
+
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="118,*"
+          BackgroundColor="#0D0D0D">
+
+        <Grid Grid.Row="0" BackgroundColor="#0D0D0D">
+
+            <ScrollView Orientation="Horizontal"
+                        HorizontalScrollBarVisibility="Never">
+
+                <HorizontalStackLayout
+                    Spacing="38"
+                    Padding="30,0"
+                    VerticalOptions="Center">
+
+                    <Label Text="Home" Style="{StaticResource NavStyle}" />
+                    <Label Text="Hours/Locations" Style="{StaticResource NavStyle}" />
+                    <Label Text="Paintball Field" Style="{StaticResource NavStyle}" />
+                    <Label Text="Prices" Style="{StaticResource NavStyle}" />
+                    <Label Text="Paintball Birthday Parties" Style="{StaticResource NavStyle}" />
+                    <Label Text="Airsoft Birthday Parties" Style="{StaticResource NavStyle}" />
+                    <Label Text="Gell Ball Parties" Style="{StaticResource NavStyle}" />
+                    <Label Text="FAQ" Style="{StaticResource NavStyle}" />
+                    <Label Text="Contact" Style="{StaticResource NavStyle}" />
+                    <Label Text="Online Store" Style="{StaticResource NavStyle}" />
+
+                </HorizontalStackLayout>
+            </ScrollView>
+
+            <BoxView HeightRequest="2"
+                     Color="#CC0000"
+                     VerticalOptions="End" />
+
+        </Grid>
+
+        <ScrollView Grid.Row="1">
+
+            <VerticalStackLayout
+                Spacing="0"
+                Padding="15,27,15,40"
+                HorizontalOptions="Fill">
+
+                <Label
+                    Text="Frequently Asked Questions"
+                    FontSize="36"
+                    FontAttributes="Bold"
+                    TextColor="White"
+                    HorizontalTextAlignment="Center"
+                    HorizontalOptions="Fill" />
+
+                <Label
+                    Text="Have a question? We may have the answer!"
+                    FontSize="20"
+                    FontAttributes="Bold"
+                    TextColor="White"
+                    HorizontalTextAlignment="Center"
+                    Margin="0,20,0,0" />
+
+                <Border
+                    MaximumWidthRequest="1100"
+                    HorizontalOptions="Center"
+                    BackgroundColor="#F2F2F2"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 9"
+                    Padding="25"
+                    Margin="0,40,0,0">
+
+                    <Grid ColumnDefinitions="*,*"
+                          ColumnSpacing="30">
+
+                        <VerticalStackLayout Grid.Column="0"
+                                             Spacing="22">
+
+                            <VerticalStackLayout>
+                                <Label Text="Does it hurt when you get hit?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Paintball hit can be described more as a sting, similar to having a rubber band snapped against your arm."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Is there a minimum age requirement to play?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Yes, for walk-on play, which is .68 caliber, the minimum age is 10 years old.&#10;For low impact parties, the minimum age is 8 years old.&#10;For gel ball parties, the minimum age is 6 years old."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="How much paint will I shoot in a day?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="The average player will shoot 500-1,000 paintballs per day. It all depends on how you shoot."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Do we need a whole team to play?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="No, walk-on players (individuals) are welcome every Saturday &amp; Sunday from 10:00am to 5:00pm.&#10;All walk-on players are joined together to play."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="What method of payments do you accept?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Cash, Credit Card, Apple Pay"
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Do you have bathrooms?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="We have porta-potties! There is no running water at the paintball field."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Can we play by ourselves?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Yes, with a group of 15 or more players and a reservation you can have a private game with a referee.&#10;You must make a reservation and leave a $100 deposit.&#10;There is no extra charge for private games."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Are you open during the week?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="We are open during the week by reservation of 15 or more players."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="What clothing should we wear?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="We recommend old clothes, something you don't mind getting dirty.&#10;Paintballs do wash out, but sometimes they leave little oil stains on clothing.&#10;Closed-toed shoes are a MUST. We do NOT allow anyone to play in flip-flops, Crocs, heels, or any other open-toed shoes.&#10;Many players will wear layers, so they can take some layers off to cool down or before getting in the car."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="What safety equipment do I need?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Many players will wear a hoodie and pull the hood up to protect their head.&#10;Some players wear elbow and knee pads.&#10;Paintball masks are a necessity. If you don't feel comfortable wearing one of ours, you can bring your own, or purchase one from our pro shop down the road."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+                            
+                            <VerticalStackLayout>
+                                <Label Text="Do we go directly to the field or the pro shop?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Everything is done at the paintball field.&#10;You can, however, stop at our pro shop for any of your paintball needs."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="What is the address for the field?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="162 O'Haire Road, Middletown, NY 10941&#10;Follow the long gravel road into our parking lot."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+                            
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1"
+                                             Spacing="22">
+
+                            <VerticalStackLayout>
+                                <Label Text="Do you play in the rain?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Yes, we play Paintball rain or shine.&#10;We do allow, and encourage players to bring pop-up canopies.&#10;AIRSOFT can NOT play in the rain, due to the guns being electric."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Is there somewhere for parents to sit during a birthday party?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Yes, we have a staging area with over 40 tables, chairs are limited at this time.&#10;Parents are welcome to stay and hang out.&#10;We do allow and encourage customers to bring pop-up tents as well as folding chairs."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Can we bring food and drinks?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Absolutely! You can bring food and drinks.&#10;There is no refrigeration or freezers to store cupcakes or cakes.&#10;We do NOT allow alcohol! Paintball and Alcohol don't mix very well.&#10;Many pizzerias will also deliver."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Can we bring a birthday cake and decorations for my child's birthday party?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="YES! You are welcome to bring cake, food and/or drinks.&#10;NO ALCOHOL.&#10;Tablecloths, balloons, and decorations are also allowed.&#10;We do ask you clean up and dispose of all decorations at the end of the party.&#10;Don't forget plates, forks, and cups! Also a knife to cut the cake!&#10;There is no refrigeration or freezers to store cupcakes or cakes."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="What if we book a birthday party package #2 and only 8 kids show up?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="This is the most asked question.&#10;We do NOT hold you to the package you book.&#10;If only 8 kids show up, then we would move you to a package #1.&#10;If more kids show up we will move you up a package."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="Do players need to wear chest protectors?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="It is NOT a requirement for a player to wear a chest protector.&#10;The only required piece of equipment is a paintball mask and barrel sock."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="We have a 12:00pm reservation, what time should we arrive?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="A party reservation is just like a tee time or dinner reservation.&#10;Example: If booked at 4pm please arrive at 4pm.&#10;You won't be eating at that time but your table will be ready for you to check in!&#10;You may arrive early but it's not totally necessary."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout>
+                                <Label Text="If we have a 10:30-2:30 birthday party, can the kids play with walk-ons when the party is over?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="Great Question! Birthday parties are a 3-4 hour package deal.&#10;Players can join walk-on play, but would need to sign in and pay the full walk-on rate."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+
+                            <VerticalStackLayout>
+                                <Label Text="I can't find the online waiver I need to sign?"
+                                       Style="{StaticResource QuestionStyle}" />
+                                <Label Text="The party host will receive a link for the online waiver.&#10;The waiver link can be sent via email, text message, or even in a Facebook event page.&#10;The online waiver link is for private parties only.&#10;It cannot be used for walk-on play."
+                                       Style="{StaticResource AnswerStyle}" />
+                            </VerticalStackLayout>
+
+                        </VerticalStackLayout>
+
+                    </Grid>
+
+                </Border>
+
+            </VerticalStackLayout>
+
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>
