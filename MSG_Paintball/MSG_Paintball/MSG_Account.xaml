@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MSG_Paintball.MSG_Account"
+             Title="My Account"
+             BackgroundColor="#111111">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="18">
+
+            <Label Text="MSG PAINTBALL"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   TextColor="#D00000"
+                   HorizontalOptions="Center" />
+
+            <Label Text="MY ACCOUNT"
+                   FontSize="25"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <Frame BackgroundColor="#1B1B1B"
+                   BorderColor="#D00000"
+                   CornerRadius="12"
+                   Padding="18">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label Text="PLAYER INFORMATION"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="#D00000" />
+
+                    <Label x:Name="PlayerNameLabel"
+                           Text="Loading player..."
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="White" />
+
+                    <Label x:Name="PlayerEmailLabel"
+                           TextColor="LightGray"
+                           FontSize="15" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label Text="MY GAME RESERVATIONS"
+                   FontSize="21"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <ActivityIndicator x:Name="LoadingIndicator"
+                               IsRunning="False"
+                               IsVisible="False"
+                               Color="#D00000" />
+
+            <Label x:Name="MessageLabel"
+                   TextColor="#FF4444"
+                   HorizontalTextAlignment="Center" />
+
+            <CollectionView x:Name="GamesCollection"
+                            SelectionMode="None">
+
+                <CollectionView.EmptyView>
+                    <Label Text="You have no game reservations."
+                           TextColor="LightGray"
+                           HorizontalTextAlignment="Center"
+                           Padding="15" />
+                </CollectionView.EmptyView>
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+
+                        <Frame BackgroundColor="#1B1B1B"
+                               BorderColor="#D00000"
+                               CornerRadius="12"
+                               Padding="15"
+                               Margin="0,6">
+
+                            <VerticalStackLayout Spacing="9">
+
+                                <Label Text="{Binding GameType}"
+                                       FontSize="20"
+                                       FontAttributes="Bold"
+                                       TextColor="#D00000" />
+
+                                <Label Text="{Binding Date}"
+                                       TextColor="White"
+                                       FontSize="15" />
+
+                                <Label Text="{Binding Time}"
+                                       TextColor="White"
+                                       FontSize="15" />
+
+                                <Label Text="{Binding Location}"
+                                       TextColor="White"
+                                       FontSize="15" />
+
+                                <Button Text="Cancel Reservation"
+                                        BackgroundColor="#D00000"
+                                        TextColor="White"
+                                        FontAttributes="Bold"
+                                        Clicked="CancelGame_Clicked"
+                                        CommandParameter="{Binding GameID}" />
+
+                            </VerticalStackLayout>
+
+                        </Frame>
+
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+            <Button Text="Refresh Reservations"
+                    BackgroundColor="#D00000"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    Clicked="Refresh_Clicked" />
+
+            <Button Text="Back"
+                    BackgroundColor="#292929"
+                    TextColor="White"
+                    Clicked="Back_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
